@@ -4,7 +4,7 @@ import { fetchCharacters } from './characters.js'
 afterEach(() => {
   vi.unstubAllGlobals()
   vi.restoreAllMocks()
-})
+}) 
 
 describe('fetchCharacters', () => {
   it('returns characters and calls fetch with the expected URL', async () => {
