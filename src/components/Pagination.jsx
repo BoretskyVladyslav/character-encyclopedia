@@ -6,7 +6,7 @@ function Pagination({ page, totalPages, onPageChange }) {
   const isLastPage = totalPages === 0 || page >= totalPages
 
   return (
-    <nav className="pagination" aria-label="Пагінація">
+    <nav className="pagination" aria-label="Пагінація"> 
       <button
         type="button"
         onClick={() => onPageChange(page - 1)}

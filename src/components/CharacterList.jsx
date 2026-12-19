@@ -6,7 +6,7 @@ function CharacterList({ results }) {
   }
 
   return (
-    <ul className="character-list">
+    <ul className="character-list"> 
       {results.map((character) => (
         <li key={character.id}>
           <CharacterCard character={character} />
