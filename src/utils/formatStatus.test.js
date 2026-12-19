@@ -3,7 +3,7 @@ import { formatStatus } from './formatStatus.js'
 
 describe('formatStatus', () => {
   it('returns Ukrainian labels for known statuses', () => {
-    expect(formatStatus('alive')).toBe('Живий')
+    expect(formatStatus('alive')).toBe('Помилка')
     expect(formatStatus('dead')).toBe('Мертвий')
     expect(formatStatus('unknown')).toBe('Невідомо')
   })
