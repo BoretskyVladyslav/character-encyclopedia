@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { formatStatus } from './formatStatus.js'
+import { formatStatus } from './formatStatus.js' 
 
 describe('formatStatus', () => {
   it('returns Ukrainian labels for known statuses', () => {

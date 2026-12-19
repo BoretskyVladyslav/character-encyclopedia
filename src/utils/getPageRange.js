@@ -5,7 +5,7 @@ export function getPageRange(current, total) {
 
   const page = Math.min(Math.max(current, 1), total)
   let start = Math.max(1, page - 2)
-  let end = Math.min(total, start + 4)
+  let end = Math.min(total, start + 4) 
 
   if (end - start + 1 < 5) {
     start = Math.max(1, end - 4)

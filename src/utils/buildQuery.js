@@ -4,7 +4,7 @@ export function buildQuery({ name = '', status = '', page } = {}) {
   const normalizedStatus = String(status ?? '').trim()
   const normalizedPage = page == null ? '' : String(page).trim()
 
-  if (normalizedName !== '') {
+  if (normalizedName !== '') { 
     params.set('name', normalizedName)
   }
 

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { buildQuery } from './buildQuery.js'
+import { buildQuery } from './buildQuery.js' 
 
 describe('buildQuery', () => {
   it('returns an empty string when no parameters are provided', () => {
